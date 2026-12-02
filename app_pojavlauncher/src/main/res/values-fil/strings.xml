@@ -11,7 +11,7 @@
     <!-- AlertDialog title -->
     <string name="alerttitle_installmod">Pumili ng mod installer</string>
     <!-- Error messages -->
-    <string name="error_fatal">Ang CS Launcher ay hindi inaasahang nag-crash</string>
+    <string name="error_fatal">Ang Morphyz Launcher ay hindi inaasahang nag-crash</string>
     <string name="error_no_version">Walang bersyon!</string>
     <string name="error_show_more">Tignan ang error</string>
     <string name="error_show_less">Magpakita ng kaunti</string>

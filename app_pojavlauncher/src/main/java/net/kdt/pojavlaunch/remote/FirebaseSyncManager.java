@@ -43,7 +43,7 @@ import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
- * CS Launcher Plus — Firebase real-time sync (admin panel driven).
+ * Morphyz Launcher — Firebase real-time sync (admin panel driven).
  *
  * Uses the official Firebase SDK (google-services.json):
  *   • announcements  → /announcements/{id}   (popup / card / page, markdown)

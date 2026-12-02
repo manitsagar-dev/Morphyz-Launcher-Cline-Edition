@@ -21,7 +21,7 @@ import net.kdt.pojavlaunch.R;
 import java.util.Map;
 
 /**
- * CS Launcher Plus — Firebase Cloud Messaging (FCM) push notifications service.
+ * Morphyz Launcher — Firebase Cloud Messaging (FCM) push notifications service.
  *
  * Handles registration token acquisition, automatic topic subscriptions
  * ("launcher_updates", "launcher_announcements", "server_news", "maintenance"),

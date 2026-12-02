@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- ═══════════════════════════════════════════════════════════════════
-     CS LAUNCHER PLUS — Premium Design System (Phase-2 LOCK, final)
+     Morphyz Launcher PLUS — Premium Design System (Phase-2 LOCK, final)
      Master reference = Controller Customisation page:
-       • Base obsidian           #0B0B0E
-       • Graphite gradients      #F21B1B22 → #F2131318
-       • Accent platinum/silver  #FFFFFF / #D0D0D0 (metallic — NO violet)
-       • Card radius             20dp (unified across every card family)
-       • Stroke                  0.75–1dp #2D2D35 family
-       • Ripple                  platinum-alpha family (#1-3x FFFFFF/FFFFFF)
-       • Semantic                installed green #22C55E · danger #FF4444
+        • Base obsidian           #0A0A0A
+        • Graphite gradients      #F21B1B22 → #F2131318
+        • Accent glowing orange   #FF7A00 / #FFB800 (metallic — NO violet)
+        • Card radius             20dp (unified across every card family)
+        • Ripple                  orange-alpha family (#1-3x FFFFFF/FFFFFF)
+        • Semantic                installed green #22C55E · danger #FF4444
      Legacy token names (cs_violet / cs_cyan / accent_purple / am_accent)
-     are KEPT for ID compatibility but now resolve to metallic silver.
-     ═══════════════════════════════════════════════════════════════════ -->
+     are KEPT for ID compatibility but now resolve to glowing orange.
+     ══════════════════════════════════════════════════════════════════ -->
 <resources>
     <!-- Base layers (exact brand values) -->
-    <color name="cs_bg_base">#0B0B0E</color>
+    <color name="cs_bg_base">#0A0A0A</color>
     <color name="cs_bg_surface">#121212</color>
     <color name="cs_bg_elevated">#1C1C1C</color>
     <color name="cs_bg_overlay">#242424</color>
@@ -25,12 +24,11 @@
     <color name="cs_glass_stroke">#26FFFFFF</color>
     <color name="cs_glass_stroke_soft">#1AFFFFFF</color>
 
-    <!-- Primary accent — platinum silver (the CS Launcher identity) -->
-    <color name="cs_accent">#FFFFFF</color>
-    <color name="cs_accent_deep">#D0D0D0</color>
-    <color name="cs_accent_light">#F4F4F8</color>
-    <color name="cs_accent_soft">#33FFFFFF</color>
-    <color name="cs_accent_glow">#40FFFFFF</color>
+    <!-- Primary accent — glowing orange-amber (the Morphyz identity) -->
+    <color name="cs_accent">#FF7A00</color>
+    <color name="cs_accent_deep">#FFB800</color>
+    <color name="cs_accent_light">#FFF0C8</color>
+    <color name="cs_accent_soft">#FFFFF0</color>
 
     <!-- Glow accent — metallic silver (legacy name kept; brand has no violet) -->
     <color name="cs_violet">#D0D0D0</color>

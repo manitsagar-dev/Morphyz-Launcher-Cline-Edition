@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/readme/logo.png" alt="CS Launcher Plus" width="140">
+<img src="assets/readme/logo.png" alt="Morphyz Launcher" width="140">
 
-# CS Launcher Plus
+# Morphyz Launcher
 
 **Minecraft: Java Edition on Android — fast, modern, and now with two engines.**
 
@@ -30,22 +30,22 @@
 
 <br><br>
 
-<img src="assets/readme/screenshots/home.png" alt="CS Launcher Plus — home" width="100%">
+<img src="assets/readme/screenshots/home.png" alt="Morphyz Launcher — home" width="100%">
 
 </div>
 
 ---
 
-## What is CS Launcher Plus?
+## What is Morphyz Launcher?
 
-CS Launcher Plus lets you play **Minecraft: Java Edition** on your Android phone or tablet — every
+Morphyz Launcher lets you play **Minecraft: Java Edition** on your Android phone or tablet — every
 version from the earliest alphas to the newest **26.x** snapshots, with Forge, Fabric, NeoForge, Quilt,
 OptiFine, shaders, resource packs and modpacks from Modrinth and CurseForge.
 
 Version **1.6** is the biggest update so far: a second game engine written in Rust, a built-in friends
 system, one-tap multiplayer hosting and voice chat — all inside the launcher you already know.
 
-> You need your own Minecraft: Java Edition account to play online. CS Launcher Plus is not affiliated
+> You need your own Minecraft: Java Edition account to play online. Morphyz Launcher is not affiliated
 > with Mojang Studios or Microsoft and ships none of their code or assets.
 
 ---
@@ -56,7 +56,7 @@ system, one-tap multiplayer hosting and voice chat — all inside the launcher y
 
 <img src="assets/readme/screenshots/cs-rust-edition.png" alt="CS Rust Edition" width="100%">
 
-**CS Rust Edition** (shown in the app as **CS Engine — Powered by Craft Studio**) is a complete Minecraft
+**CS Rust Edition** (shown in the app as **Morphyz Engine — Powered by Craft Studio**) is a complete Minecraft
 Java 26.3 client rewritten in Rust and rendered with Vulkan. No Java runtime, no translation layers,
 far less memory — it starts in seconds and runs smoothly on phones that struggle with the Java engine.
 
@@ -168,7 +168,7 @@ A friends system that lives in the launcher **and** in the game.
 
 ## License and credits
 
-CS Launcher Plus is free software under the **GNU LGPL v3**, a fork of the
+Morphyz Launcher is free software under the **GNU LGPL v3**, a fork of the
 [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher) family
 ([Amethyst](https://github.com/AngelAuraMC/Amethyst-Android)).
 **CS Rust Edition** is **MIT** licensed, derived from [Horizon](https://github.com/horizon-rust/horizon)
@@ -181,8 +181,8 @@ notices**, and in `NOTICE` / `assets/licenses` in this repository. Highlights: O
 LWJGL (BSD-3), GLFW / SDL3 (zlib), Holy GL4ES, Mesa/Zink (MIT), LTW (LGPL-3), MobileGlues / CSGE (LGPL-2.1),
 wgpu, winit, e4mc (MIT/Apache-2.0), authlib-injector (AGPL-3, separate program).
 
-Minecraft is a trademark of Mojang Synergies AB / Microsoft. "Craft Studio", "CS Launcher Plus",
-"CS Engine" and "CS Rust Edition" are Craft Studio's. Privacy policy: in the app (About › Privacy
+Minecraft is a trademark of Mojang Synergies AB / Microsoft. "Craft Studio", "Morphyz Launcher",
+"Morphyz Engine" and "CS Rust Edition" are Craft Studio's. Privacy policy: in the app (About › Privacy
 policy) and in `PRIVACY_POLICY_en` / `PRIVACY_POLICY_hi`.
 
 <div align="center">

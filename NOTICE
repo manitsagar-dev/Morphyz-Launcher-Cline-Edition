@@ -2,7 +2,7 @@
 ║                            NOTICE                             ║
 ╚════════════════════════════════════════════════════════════════╝
 
-PROJECT: CS Launcher V3
+PROJECT: Morphyz Launcher V3
 ORGANIZATION: Craft Studio Development Group
 
 Copyright © 2026 Craft Studio Development Group
@@ -14,7 +14,7 @@ Developer/Creator: ROHIT_45
 OPEN SOURCE ATTRIBUTION
 ─────────────────────────────────────────────────────────────────
 
-CS Launcher is based on and contains code derived from
+Morphyz Launcher is based on and contains code derived from
 PojavLauncher.
 
 Original Project:
@@ -33,6 +33,10 @@ All modifications, additions, bug fixes, UI redesigns,
 optimizations, and improvements made by Craft Studio
 Development Group are distributed under the GNU General
 Public License v3.0 (GPLv3).
+
+Morphyz Launcher (including Morphyz Engine) is based on CS Launcher,
+PojavLauncher, and open-source Rust Minecraft engine projects under
+GPL-3.0.
 
 ═══════════════════════════════════════════════════════════════════
 
@@ -92,4 +96,4 @@ ARISING FROM THE USE OF THIS SOFTWARE.
 
 Licensed under GNU General Public License v3.0 (GPLv3)
 
-═══════════════════════════════════════════════════════════════════
+══════════════════════════════════════════════════════════════════

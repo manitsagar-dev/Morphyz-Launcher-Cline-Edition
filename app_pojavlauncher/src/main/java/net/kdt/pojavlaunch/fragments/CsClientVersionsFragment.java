@@ -19,7 +19,7 @@ import net.kdt.pojavlaunch.csclient.CsClientSelection;
 import java.util.List;
 
 /**
- * CS Client — version picker (Aurora design, CS Launcher Plus V1.0).
+ * C Morphyz Client — version picker (Aurora design, Morphyz Launcher V1.0).
  *
  * <p>Hero brand card + version cards that cascade in with the shared
  * {@code aur_cascade} layout animation; each card uses the new
@@ -76,7 +76,7 @@ public class CsClientVersionsFragment extends Fragment {
                     if (!isAdded()) return;
                     load.setVisibility(View.GONE);
                     Toast.makeText(requireContext(),
-                            "Could not load bundled CS Client versions", Toast.LENGTH_LONG).show();
+                            "Could not load bundled Morphyz Engine versions", Toast.LENGTH_LONG).show();
                 });
             }
         });
@@ -117,7 +117,7 @@ public class CsClientVersionsFragment extends Fragment {
 
         TextView tag = t("MINECRAFT  •  FABRIC  •  VERIFIED", 7, 0xFF9AA0AC, true);
         TextView title = t("Minecraft " + mc, 17, 0xFFF4F6F9, true);
-        TextView sub = t("CS Client " + e.build + " • bundled & verified", 9, 0xFF8A909C, false);
+        TextView sub = t("Morphyz Engine " + e.build + " • bundled & verified", 9, 0xFF8A909C, false);
         LinearLayout.LayoutParams subLp = new LinearLayout.LayoutParams(-2, -2);
         subLp.topMargin = dp(2);
         text.addView(tag);
